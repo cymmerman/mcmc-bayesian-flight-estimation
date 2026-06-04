@@ -1,0 +1,6 @@
+MCMC Bayesian Flight Parameter Estimation Report
+Acceptance rate: 21.6%
+Samples: 4000
+Launch Angle: true=45.00000, estimated=45.07012, error=0.16%
+Init Velocity: true=800.00000, estimated=794.73373, error=0.66%
+Drag Coeff: true=0.00005, estimated=0.00005, error=1.09%
